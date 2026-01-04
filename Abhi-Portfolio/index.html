@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhineet Chavan - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * {
+            scroll-behavior: smooth;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .animate-fade-in {
+            animation: fadeIn 1s ease-out;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .animate-bounce {
+            animation: bounce 2s infinite;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(to right, #c084fc, #f472b6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 text-white">
+    
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <h1 class="text-2xl font-bold gradient-text">AC</h1>
+                <div class="flex gap-6">
+                    <a href="#home" class="nav-link hover:text-purple-400 transition-colors">Home</a>
+                    <a href="#about" class="nav-link hover:text-purple-400 transition-colors">About</a>
+                    <a href="#skills" class="nav-link hover:text-purple-400 transition-colors">Skills</a>
+                    <a href="#projects" class="nav-link hover:text-purple-400 transition-colors">Projects</a>
+                    <a href="#contact" class="nav-link hover:text-purple-400 transition-colors">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center px-6 pt-20">
+        <div class="text-center max-w-4xl">
+            <div class="mb-8 animate-fade-in">
+                <h2 class="text-6xl font-bold mb-4 gradient-text">
+                    Abhineet Chavan
+                </h2>
+                <p class="text-2xl text-purple-300 mb-6">Software Development Engineer</p>
+                <p class="text-lg text-gray-300 mb-8 max-w-2xl mx-auto">
+                    Electronics Engineering graduate with strong expertise in full-stack development, 
+                    data structures, and cloud technologies. Passionate about building scalable software solutions.
+                </p>
+            </div>
+            
+            <div class="flex gap-4 justify-center mb-12">
+                <a href="https://github.com/Abhineet0608" target="_blank" rel="noopener noreferrer" 
+                   class="p-3 bg-purple-600 hover:bg-purple-700 rounded-full transition-colors">
+                    <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                    </svg>
+                </a>
+                <a href="https://linkedin.com/in/abhineet-chavan" target="_blank" rel="noopener noreferrer"
+                   class="p-3 bg-purple-600 hover:bg-purple-700 rounded-full transition-colors">
+                    <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                </a>
+                <a href="mailto:abhineetchavan@gmail.com"
+                   class="p-3 bg-purple-600 hover:bg-purple-700 rounded-full transition-colors">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                        <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                </a>
+            </div>
+
+            <a href="#about" class="inline-block animate-bounce">
+                <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-purple-400">
+                    <polyline points="6 9 12 15 18 9"/>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="min-h-screen flex items-center px-6 py-20">
+        <div class="max-w-6xl mx-auto w-full">
+            <h2 class="text-4xl font-bold mb-12 text-center gradient-text">About Me</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-slate-800/50 backdrop-blur-sm p-8 rounded-xl border border-purple-500/20">
+                    <svg width="40" height="40" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-purple-400 mb-4">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                    </svg>
+                    <h3 class="text-2xl font-bold mb-4">Education</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="text-lg font-semibold text-purple-300">Bachelor of Technology - Electronics Engineering</h4>
+                            <p class="text-gray-400">Yeshwantrao Chavan College of Engineering</p>
+                            <p class="text-gray-500">Nov 2022 - June 2026 | GPA: 7.92</p>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-purple-300">HSC 12th Board</h4>
+                            <p class="text-gray-400">Bharat Vidyalaya</p>
+                            <p class="text-gray-500">April 2022 | 92.00%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/50 backdrop-blur-sm p-8 rounded-xl border border-purple-500/20">
+                    <svg width="40" height="40" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-purple-400 mb-4">
+                        <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                    </svg>
+                    <h3 class="text-2xl font-bold mb-4">Experience</h3>
+                    <div>
+                        <h4 class="text-lg font-semibold text-purple-300">Project Apprentice - Full Stack Web Developer</h4>
+                        <p class="text-gray-400">WeIntern Summer Training 2025</p>
+                        <p class="text-gray-500 mb-3">Dec 2025 - May 2026 (Present) | Remote</p>
+                        <ul class="text-gray-400 space-y-2 text-sm">
+                            <li>• Working as a Full Stack Web Developer</li>
+                            <li>• Research, learn, and implement domain-specific skills</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 bg-slate-800/50 backdrop-blur-sm p-8 rounded-xl border border-purple-500/20">
+                <svg width="40" height="40" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-purple-400 mb-4">
+                    <circle cx="12" cy="8" r="7"/>
+                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+                </svg>
+                <h3 class="text-2xl font-bold mb-4">Achievements & Certifications</h3>
+                <ul class="grid md:grid-cols-2 gap-3 text-gray-300">
+                    <li>✨ HackerRank: 4-star rating in Java (Silver Badge)</li>
+                    <li>✨ HackerRank: 3-star rating in Problem Solving (Bronze Badge)</li>
+                    <li>✨ Completed AWS platform course</li>
+                    <li>✨ Led final year college project team</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="min-h-screen flex items-center px-6 py-20">
+        <div class="max-w-6xl mx-auto w-full">
+            <h2 class="text-4xl font-bold mb-12 text-center gradient-text">Technical Skills</h2>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-slate-800/50 backdrop-blur-sm p-6 rounded-xl border border-purple-500/20 hover:border-purple-500/50 transition-all">
+                    <svg width="40" height="40" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-purple-400 mb-4">
+                        <polyline points="16 18 22 12 16 6"/>
+                        <polyline points="8 6 2 12 8 18"/>
+                    </svg>
+                    <h3 class="text-xl font-bold mb-4">Languages</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-purple-600/30 rounded-full text-sm">Java</span>
+                        <span class="px-3 py-1 bg-purple-600/30 rounded-full text-sm">Python</span>
+                        <span class="px-3 py-1 bg-purple-600/30 rounded-full text-sm">C</span>
+                        <span class="px-3 py-1 bg-purple-600/30 rounded-full text-sm">C++</span>
+                        <span class="px-3 py-1 bg-purple-600/30 rounded-full text-sm">JavaScript</span>
+                        <span class="px-3 py-1 bg-purple-600/30 rounded-full text-sm">SQL</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/50 backdrop-blur-sm p-6 rounded-xl border border-purple-500/20 hover:border-purple-500/50 transition-all">
+                    <svg width="40" height="40" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-purple-400 mb-4">
+                        <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                        <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                        <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                    </svg>
+                    <h3 class="text-xl font-bold mb-4">Frameworks & Tools</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-pink-600/30 rounded-full text-sm">Spring Boot</span>
+                        <span class="px-3 py-1 bg-pink-600/30 rounded-full text-sm">Flask</span>
+                        <span class="px-3 py-1 bg-pink-600/30 rounded-full text-sm">HTML/CSS</span>
+                        <span class="px-3 py-1 bg-pink-600/30 rounded-full text-sm">PostgreSQL</span>
+                        <span class="px-3 py-1 bg-pink-600/30 rounded-full text-sm">MySQL</span>
+                        <span class="px-3 py-1 bg-pink-600/30 rounded-full text-sm">MongoDB</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/50 backdrop-blur-sm p-6 rounded-xl border border-purple-500/20 hover:border-purple-500/50 transition-all">
+                    <svg width="40" height="40" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-purple-400 mb-4">
+                        <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>
+                    </svg>
+                    <h3 class="text-xl font-bold mb-4">Core Competencies</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-purple-600/30 rounded-full text-sm">DSA</span>
+                        <span class="px-3 py-1 bg-purple-600/30 rounded-full text-sm">OOP</span>
+                        <span class="px-3 py-1 bg-purple-600/30 rounded-full text-sm">AWS</span>
+                        <span class="px-3 py-1 bg-purple-600/30 rounded-full text-sm">Docker</span>
+                        <span class="px-3 py-1 bg-purple-600/30 rounded-full text-sm">REST API</span>
+                        <span class="px-3 py-1 bg-purple-600/30 rounded-full text-sm">Microservices</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="min-h-screen flex items-center px-6 py-20">
+        <div class="max-w-6xl mx-auto w-full">
+            <h2 class="text-4xl font-bold mb-12 text-center gradient-text">Featured Projects</h2>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-slate-800/50 backdrop-blur-sm p-6 rounded-xl border border-purple-500/20 hover:border-purple-500/50 transition-all">
+                    <h3 class="text-2xl font-bold mb-3 text-purple-300">E-Commerce Platform</h3>
+                    <p class="text-gray-400 mb-4">Full Stack Backend Development</p>
+                    <p class="text-gray-300 mb-4 text-sm">
+                        Designed RESTful API backend with Python/Flask for authentication, product catalog, and order processing. 
+                        Integrated AWS Lambda and S3 for async image processing, improving page load time by 15%.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-2 py-1 bg-purple-600/20 rounded text-xs">Python</span>
+                        <span class="px-2 py-1 bg-purple-600/20 rounded text-xs">Flask</span>
+                        <span class="px-2 py-1 bg-purple-600/20 rounded text-xs">PostgreSQL</span>
+                        <span class="px-2 py-1 bg-purple-600/20 rounded text-xs">AWS Lambda</span>
+                        <span class="px-2 py-1 bg-purple-600/20 rounded text-xs">S3</span>
+                        <span class="px-2 py-1 bg-purple-600/20 rounded text-xs">Docker</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/50 backdrop-blur-sm p-6 rounded-xl border border-purple-500/20 hover:border-purple-500/50 transition-all">
+                    <h3 class="text-2xl font-bold mb-3 text-purple-300">Real-Time Chat Application</h3>
+                    <p class="text-gray-400 mb-4">Microservices Architecture</p>
+                    <p class="text-gray-300 mb-4 text-sm">
+                        Developed scalable multi-user chat with Spring Boot and WebSockets. Implemented microservices architecture 
+                        separating authentication from messaging service, with MySQL for session and message persistence.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-2 py-1 bg-pink-600/20 rounded text-xs">Java</span>
+                        <span class="px-2 py-1 bg-pink-600/20 rounded text-xs">Spring Boot</span>
+                        <span class="px-2 py-1 bg-pink-600/20 rounded text-xs">WebSockets</span>
+                        <span class="px-2 py-1 bg-pink-600/20 rounded text-xs">MySQL</span>
+                        <span class="px-2 py-1 bg-pink-600/20 rounded text-xs">Microservices</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/50 backdrop-blur-sm p-6 rounded-xl border border-purple-500/20 hover:border-purple-500/50 transition-all">
+                    <h3 class="text-2xl font-bold mb-3 text-purple-300">DSA-Optimized Pathfinding Visualizer</h3>
+                    <p class="text-gray-400 mb-4">Algorithm Visualization</p>
+                    <p class="text-gray-300 mb-4 text-sm">
+                        Implemented and visualized graph search algorithms (Dijkstra's, A*) using JavaScript on HTML5 canvas. 
+                        Achieved rendering speeds under 100ms for large-scale grids through optimization.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-2 py-1 bg-purple-600/20 rounded text-xs">JavaScript</span>
+                        <span class="px-2 py-1 bg-purple-600/20 rounded text-xs">HTML5 Canvas</span>
+                        <span class="px-2 py-1 bg-purple-600/20 rounded text-xs">DSA</span>
+                        <span class="px-2 py-1 bg-purple-600/20 rounded text-xs">Algorithms</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/50 backdrop-blur-sm p-6 rounded-xl border border-purple-500/20 hover:border-purple-500/50 transition-all">
+                    <h3 class="text-2xl font-bold mb-3 text-purple-300">IoT Gas Leakage Alert System</h3>
+                    <p class="text-gray-400 mb-4">Industrial Safety System</p>
+                    <p class="text-gray-300 mb-4 text-sm">
+                        Designed smart system for real-time gas leak detection and emergency response. 
+                        Integrated IoT with web interface for predictive safety and advanced monitoring.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="px-2 py-1 bg-pink-600/20 rounded text-xs">C</span>
+                        <span class="px-2 py-1 bg-pink-600/20 rounded text-xs">Arduino</span>
+                        <span class="px-2 py-1 bg-pink-600/20 rounded text-xs">IoT</span>
+                        <span class="px-2 py-1 bg-pink-600/20 rounded text-xs">HTML/CSS</span>
+                        <span class="px-2 py-1 bg-pink-600/20 rounded text-xs">Embedded Systems</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="min-h-screen flex items-center px-6 py-20">
+        <div class="max-w-4xl mx-auto w-full text-center">
+            <h2 class="text-4xl font-bold mb-12 gradient-text">Get In Touch</h2>
+            
+            <p class="text-xl text-gray-300 mb-12">
+                I'm currently looking for new opportunities. Whether you have a question or just want to say hi, 
+                I'll try my best to get back to you!
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-6 mb-12">
+                <div class="bg-slate-800/50 backdrop-blur-sm p-6 rounded-xl border border-purple-500/20">
+                    <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-purple-400 mx-auto mb-3">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                        <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                    <h3 class="font-semibold mb-2">Email</h3>
+                    <a href="mailto:abhineetchavan@gmail.com" class="text-purple-300 hover:text-purple-400 text-sm">
+                        abhineetchavan@gmail.com
+                    </a>
+                </div>
+
+                <div class="bg-slate-800/50 backdrop-blur-sm p-6 rounded-xl border border-purple-500/20">
+                    <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-purple-400 mx-auto mb-3">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    <h3 class="font-semibold mb-2">Phone</h3>
+                    <a href="tel:+919623121874" class="text-purple-300 hover:text-purple-400 text-sm">
+                        +91-9623121874
+                    </a>
+                </div>
+
+                <div class="bg-slate-800/50 backdrop-blur-sm p-6 rounded-xl border border-purple-500/20">
+                    <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="text-purple-400 mx-auto mb-3">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                        <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                    <h3 class="font-semibold mb-2">Location</h3>
+                    <p class="text-purple-300 text-sm">Nagpur, Maharashtra</p>
+                </div>
+            </div>
+
+            <a href="https://github.com/Abhineet0608" target="_blank" rel="noopener noreferrer"
+               class="inline-block px-8 py-3 bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 rounded-full font-semibold transition-all transform hover:scale-105">
+                View GitHub Profile
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900/50 backdrop-blur-sm py-8 text-center border-t border-purple-500/20">
+        <p class="text-gray-400">
+            © 2026 Abhineet Chavan. Built with HTML, CSS & JavaScript.
+        </p>
+    </footer>
+
+    <script>
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.style.backgroundColor = 'rgba(15, 23, 42, 0.95)';
+                navbar.style.backdropFilter = 'blur(10px)';
+                navbar.style.boxShadow = '0 10px 15px -3px rgba(0, 0, 0, 0.1)';
+            } else {
+                navbar.style.backgroundColor = 'transparent';
+                navbar.style.backdropFilter = 'none';
+                navbar.style.boxShadow = 'none';
+            }
+        });
+
+        // Active nav link on scroll
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-purple-400');
+                if (link.getAttribute('href').substring(1) === current) {
+                    link.classList.add('text-purple-400');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
